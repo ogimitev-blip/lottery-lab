@@ -1,0 +1,185 @@
+{
+  "schema": "lottery_lab_draw92_user_report_20261122_v1",
+  "game": "6/49",
+  "draw_no": 92,
+  "draw_date": "2026-11-22",
+  "reported_result": [
+    3,
+    18,
+    19,
+    29,
+    34,
+    37
+  ],
+  "verification": "USER_REPORTED_PENDING_OFFICIAL_BST_RESULT_PUBLICATION",
+  "source_proposal": "data/proposed_tickets_2026-11-22_draw92_paired_8x649_v2.json",
+  "source_controls": "data/proposed_tickets_2026-11-22_draw92_paired_7x649.json",
+  "graded_eight": [
+    {
+      "line": 1,
+      "matched": [
+        29
+      ],
+      "hits": 1
+    },
+    {
+      "line": 2,
+      "matched": [],
+      "hits": 0
+    },
+    {
+      "line": 3,
+      "matched": [
+        37
+      ],
+      "hits": 1
+    },
+    {
+      "line": 4,
+      "matched": [
+        19,
+        29,
+        34
+      ],
+      "hits": 3
+    },
+    {
+      "line": 5,
+      "matched": [],
+      "hits": 0
+    },
+    {
+      "line": 6,
+      "matched": [
+        37
+      ],
+      "hits": 1
+    },
+    {
+      "line": 7,
+      "matched": [],
+      "hits": 0
+    },
+    {
+      "line": 8,
+      "matched": [
+        3
+      ],
+      "hits": 1
+    }
+  ],
+  "graded_controls": {
+    "twoSwaps": [
+      {
+        "line": 1,
+        "matched": [
+          29
+        ],
+        "hits": 1
+      },
+      {
+        "line": 2,
+        "matched": [],
+        "hits": 0
+      },
+      {
+        "line": 3,
+        "matched": [
+          37
+        ],
+        "hits": 1
+      },
+      {
+        "line": 4,
+        "matched": [
+          19,
+          29
+        ],
+        "hits": 2
+      },
+      {
+        "line": 5,
+        "matched": [],
+        "hits": 0
+      },
+      {
+        "line": 6,
+        "matched": [
+          37
+        ],
+        "hits": 1
+      },
+      {
+        "line": 7,
+        "matched": [],
+        "hits": 0
+      }
+    ],
+    "sevenDisjoint": [
+      {
+        "line": 1,
+        "matched": [
+          29
+        ],
+        "hits": 1
+      },
+      {
+        "line": 2,
+        "matched": [],
+        "hits": 0
+      },
+      {
+        "line": 3,
+        "matched": [
+          37
+        ],
+        "hits": 1
+      },
+      {
+        "line": 4,
+        "matched": [],
+        "hits": 0
+      },
+      {
+        "line": 5,
+        "matched": [
+          18,
+          19
+        ],
+        "hits": 2
+      },
+      {
+        "line": 6,
+        "matched": [
+          34
+        ],
+        "hits": 1
+      },
+      {
+        "line": 7,
+        "matched": [
+          3
+        ],
+        "hits": 1
+      }
+    ]
+  },
+  "prize_3_eur": "PENDING_OFFICIAL_PUBLICATION",
+  "stake_eur_if_all_eight_bought": 7.2,
+  "actual_ticket_purchase": "NOT_CONFIRMED",
+  "evaluation": {
+    "lines_with_3plus": 1,
+    "lines_with_4plus": 0,
+    "pool_winners": [
+      3,
+      19,
+      29,
+      34,
+      37
+    ],
+    "missed_winners": [
+      18
+    ]
+  },
+  "note": "All scores computed from pre-draw frozen records, not the model's post-result selection. Control arm wins are hypothetical. Do not change model based on a single draw."
+}
