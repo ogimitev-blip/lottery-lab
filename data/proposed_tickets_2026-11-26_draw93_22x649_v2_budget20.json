@@ -1,0 +1,335 @@
+{
+  "schema": "lottery_lab_draw93_budget20_22_rows_v2",
+  "game": "6/49",
+  "draw_no": 93,
+  "draw_date": "2026-11-26",
+  "status": "FROZEN_PREDRAW_ALTERNATIVE_NOT_CONFIRMED_PLAYED",
+  "supersedes_if_user_chooses": "data/proposed_tickets_2026-11-26_draw93_8x649_v1.json",
+  "source_file": "data/proposed_tickets_2026-11-26_draw93_8x649_v1.json",
+  "source_sha": "c3ea700c0a1b2f2564f0cafcc8953e939f959b5f",
+  "revision": "Expanded alternative to 8-line proposal at user-requested budget €20. Original eight are unchanged; 14 additional rows are coverage-optimized and do not include System #9.",
+  "rows": [
+    [
+      8,
+      19,
+      20,
+      29,
+      37,
+      38
+    ],
+    [
+      9,
+      11,
+      16,
+      27,
+      30,
+      49
+    ],
+    [
+      2,
+      10,
+      15,
+      33,
+      35,
+      36
+    ],
+    [
+      8,
+      18,
+      21,
+      28,
+      37,
+      38
+    ],
+    [
+      9,
+      11,
+      17,
+      26,
+      30,
+      48
+    ],
+    [
+      3,
+      10,
+      13,
+      33,
+      34,
+      36
+    ],
+    [
+      22,
+      23,
+      24,
+      42,
+      45,
+      47
+    ],
+    [
+      4,
+      7,
+      12,
+      39,
+      43,
+      46
+    ],
+    [
+      9,
+      14,
+      28,
+      31,
+      41,
+      42
+    ],
+    [
+      6,
+      12,
+      15,
+      27,
+      38,
+      40
+    ],
+    [
+      1,
+      20,
+      24,
+      35,
+      40,
+      41
+    ],
+    [
+      3,
+      6,
+      16,
+      29,
+      31,
+      43
+    ],
+    [
+      14,
+      19,
+      21,
+      46,
+      47,
+      49
+    ],
+    [
+      6,
+      20,
+      23,
+      25,
+      33,
+      44
+    ],
+    [
+      2,
+      3,
+      18,
+      22,
+      39,
+      41
+    ],
+    [
+      5,
+      17,
+      29,
+      30,
+      32,
+      40
+    ],
+    [
+      2,
+      11,
+      21,
+      31,
+      32,
+      34
+    ],
+    [
+      4,
+      13,
+      18,
+      25,
+      32,
+      35
+    ],
+    [
+      1,
+      4,
+      7,
+      36,
+      37,
+      42
+    ],
+    [
+      5,
+      10,
+      14,
+      25,
+      26,
+      27
+    ],
+    [
+      1,
+      8,
+      16,
+      44,
+      45,
+      49
+    ],
+    [
+      5,
+      15,
+      19,
+      34,
+      44,
+      48
+    ]
+  ],
+  "first_eight_original_unchanged": true,
+  "added_rows_9_to_22": [
+    [
+      9,
+      14,
+      28,
+      31,
+      41,
+      42
+    ],
+    [
+      6,
+      12,
+      15,
+      27,
+      38,
+      40
+    ],
+    [
+      1,
+      20,
+      24,
+      35,
+      40,
+      41
+    ],
+    [
+      3,
+      6,
+      16,
+      29,
+      31,
+      43
+    ],
+    [
+      14,
+      19,
+      21,
+      46,
+      47,
+      49
+    ],
+    [
+      6,
+      20,
+      23,
+      25,
+      33,
+      44
+    ],
+    [
+      2,
+      3,
+      18,
+      22,
+      39,
+      41
+    ],
+    [
+      5,
+      17,
+      29,
+      30,
+      32,
+      40
+    ],
+    [
+      2,
+      11,
+      21,
+      31,
+      32,
+      34
+    ],
+    [
+      4,
+      13,
+      18,
+      25,
+      32,
+      35
+    ],
+    [
+      1,
+      4,
+      7,
+      36,
+      37,
+      42
+    ],
+    [
+      5,
+      10,
+      14,
+      25,
+      26,
+      27
+    ],
+    [
+      1,
+      8,
+      16,
+      44,
+      45,
+      49
+    ],
+    [
+      5,
+      15,
+      19,
+      34,
+      44,
+      48
+    ]
+  ],
+  "methodology": "8 K22/near-variant/Shape/Diversity rows carried forward; 14 additional rows optimized for full 49-number coverage, final frequency 2 or 3 appearances per number, balanced parity and low/high, no shared 3+ numbers between any additional row and another row. This pattern is not predictive.",
+  "coverage": {
+    "number_of_distinct_numbers": 49,
+    "frequency_distribution": {
+      "exactly_two": 15,
+      "exactly_three": 34
+    },
+    "new_rows_any_3plus_overlaps": 0
+  },
+  "budget": {
+    "lines": 22,
+    "eur_per_line": 0.9,
+    "total_eur": 19.8,
+    "nearest_to_eur20_without_exceeding": true,
+    "alternative_23_lines_eur": 20.7,
+    "game_642_lines": 0
+  },
+  "controls": "Preserved in original 8-line file; all control lines are research-only. No claim that any user ticket was purchased.",
+  "result_cutoff": {
+    "official_verified_through": 91,
+    "draw92_numbers_user_reported": [
+      3,
+      18,
+      19,
+      29,
+      34,
+      37
+    ],
+    "draw92_official_verification_pending": true
+  },
+  "warnings": "Fair random draws give every unique 6-number line identical jackpot probability. Higher spend scales probability and expected losses, does not create edge. Winning streak not a basis to increase usual spending; confirm budget and use at user's discretion."
+}
