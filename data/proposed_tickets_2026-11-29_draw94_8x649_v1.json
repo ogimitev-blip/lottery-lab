@@ -1,0 +1,275 @@
+{
+  "schema": "lottery_lab_draw94_8x649_3plus3plus2_v1",
+  "game": "6/49",
+  "draw_no": 94,
+  "draw_date": "2026-11-29",
+  "timezone": "Europe/Sofia",
+  "status": "FROZEN_PREDRAW_PROPOSAL_NOT_CONFIRMED_PLAYED",
+  "historical_cutoff": {
+    "last_official_draw_no": 93,
+    "last_draw_date": "2026-11-26",
+    "last_winning_numbers": [
+      14,
+      16,
+      20,
+      21,
+      35,
+      42
+    ],
+    "history_sha": "bdc8afedba3d08789fe15016139a5b9bfbe07668"
+  },
+  "model": "lottery/models.py production_score_649 + flex_pool k22; ranked-band parity-balanced selection; experiment not validated",
+  "pool_k22": [
+    20,
+    16,
+    27,
+    36,
+    37,
+    15,
+    10,
+    29,
+    35,
+    21,
+    30,
+    33,
+    19,
+    11,
+    9,
+    49,
+    2,
+    38,
+    23,
+    8,
+    14,
+    18
+  ],
+  "overlay": [
+    14,
+    18
+  ],
+  "main18": [
+    20,
+    16,
+    27,
+    36,
+    37,
+    15,
+    10,
+    29,
+    35,
+    21,
+    30,
+    33,
+    19,
+    11,
+    9,
+    49,
+    2,
+    38
+  ],
+  "rows": [
+    [
+      11,
+      15,
+      20,
+      30,
+      35,
+      38
+    ],
+    [
+      2,
+      9,
+      16,
+      29,
+      33,
+      37
+    ],
+    [
+      10,
+      19,
+      21,
+      27,
+      36,
+      49
+    ],
+    [
+      13,
+      18,
+      20,
+      30,
+      35,
+      39
+    ],
+    [
+      3,
+      8,
+      16,
+      29,
+      33,
+      34
+    ],
+    [
+      12,
+      17,
+      21,
+      27,
+      36,
+      48
+    ],
+    [
+      22,
+      23,
+      24,
+      41,
+      44,
+      47
+    ],
+    [
+      1,
+      7,
+      14,
+      32,
+      43,
+      46
+    ]
+  ],
+  "roles": [
+    "Main A",
+    "Main B",
+    "Main C",
+    "Near variant A",
+    "Near variant B",
+    "Near variant C",
+    "Shape (22,23,24)",
+    "Broad distinct coverage"
+  ],
+  "pairs": [
+    {
+      "id": "A",
+      "primary": [
+        11,
+        15,
+        20,
+        30,
+        35,
+        38
+      ],
+      "variant": [
+        13,
+        18,
+        20,
+        30,
+        35,
+        39
+      ],
+      "retained": [
+        20,
+        30,
+        35
+      ],
+      "swaps": [
+        {
+          "from": 11,
+          "to": 13
+        },
+        {
+          "from": 15,
+          "to": 18
+        },
+        {
+          "from": 38,
+          "to": 39
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "primary": [
+        2,
+        9,
+        16,
+        29,
+        33,
+        37
+      ],
+      "variant": [
+        3,
+        8,
+        16,
+        29,
+        33,
+        34
+      ],
+      "retained": [
+        16,
+        29,
+        33
+      ],
+      "swaps": [
+        {
+          "from": 2,
+          "to": 3
+        },
+        {
+          "from": 9,
+          "to": 8
+        },
+        {
+          "from": 37,
+          "to": 34
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "primary": [
+        10,
+        19,
+        21,
+        27,
+        36,
+        49
+      ],
+      "variant": [
+        12,
+        17,
+        21,
+        27,
+        36,
+        48
+      ],
+      "retained": [
+        21,
+        27,
+        36
+      ],
+      "swaps": [
+        {
+          "from": 10,
+          "to": 12
+        },
+        {
+          "from": 19,
+          "to": 17
+        },
+        {
+          "from": 49,
+          "to": 48
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "distinct": 39,
+    "first_six_distinct": 27,
+    "shape_new": 6,
+    "broad_new": 6
+  },
+  "budget": {
+    "lines": 8,
+    "eur_per_line": 0.9,
+    "total_eur": 7.2
+  },
+  "system_9_excluded": true,
+  "caveat": "No verified predictive advantage; structure affects overlap, not drawn-number odds. Actual purchase not confirmed."
+}
