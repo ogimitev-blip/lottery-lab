@@ -1,0 +1,515 @@
+{
+  "schema": "lottery_lab_draw93_official_result_score_v1",
+  "game": "6/49",
+  "draw_no": 93,
+  "draw_date": "2026-11-26",
+  "winning_numbers": [
+    14,
+    16,
+    20,
+    21,
+    35,
+    42
+  ],
+  "official_source": "https://info.toto.bg/results/6x49/2026-93",
+  "verified_official": true,
+  "official_payouts_eur": {
+    "3": 7.1,
+    "4": 42.5,
+    "5": 4745.6,
+    "6": 0
+  },
+  "versions": [
+    {
+      "path": "data/proposed_tickets_2026-11-26_draw93_8x649_v1.json",
+      "status": "FROZEN_PREDRAW",
+      "lines": 8,
+      "stake_if_played_eur": 7.2,
+      "payout_if_played_eur": 0,
+      "net_if_played_eur": -7.2,
+      "details": [
+        {
+          "line": 1,
+          "numbers": [
+            8,
+            19,
+            20,
+            29,
+            37,
+            38
+          ],
+          "matching_numbers": [
+            20
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 2,
+          "numbers": [
+            9,
+            11,
+            16,
+            27,
+            30,
+            49
+          ],
+          "matching_numbers": [
+            16
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 3,
+          "numbers": [
+            2,
+            10,
+            15,
+            33,
+            35,
+            36
+          ],
+          "matching_numbers": [
+            35
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 4,
+          "numbers": [
+            8,
+            18,
+            21,
+            28,
+            37,
+            38
+          ],
+          "matching_numbers": [
+            21
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 5,
+          "numbers": [
+            9,
+            11,
+            17,
+            26,
+            30,
+            48
+          ],
+          "matching_numbers": [],
+          "match_count": 0
+        },
+        {
+          "line": 6,
+          "numbers": [
+            3,
+            10,
+            13,
+            33,
+            34,
+            36
+          ],
+          "matching_numbers": [],
+          "match_count": 0
+        },
+        {
+          "line": 7,
+          "numbers": [
+            22,
+            23,
+            24,
+            42,
+            45,
+            47
+          ],
+          "matching_numbers": [
+            42
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 8,
+          "numbers": [
+            4,
+            7,
+            12,
+            39,
+            43,
+            46
+          ],
+          "matching_numbers": [],
+          "match_count": 0
+        }
+      ]
+    },
+    {
+      "path": "data/proposed_tickets_2026-11-26_draw93_22x649_v2_budget20.json",
+      "status": "FROZEN_PREDRAW",
+      "lines": 22,
+      "stake_if_played_eur": 19.8,
+      "payout_if_played_eur": 0,
+      "net_if_played_eur": -19.8,
+      "details": [
+        {
+          "line": 1,
+          "numbers": [
+            8,
+            19,
+            20,
+            29,
+            37,
+            38
+          ],
+          "matching_numbers": [
+            20
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 2,
+          "numbers": [
+            9,
+            11,
+            16,
+            27,
+            30,
+            49
+          ],
+          "matching_numbers": [
+            16
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 3,
+          "numbers": [
+            2,
+            10,
+            15,
+            33,
+            35,
+            36
+          ],
+          "matching_numbers": [
+            35
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 4,
+          "numbers": [
+            8,
+            18,
+            21,
+            28,
+            37,
+            38
+          ],
+          "matching_numbers": [
+            21
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 5,
+          "numbers": [
+            9,
+            11,
+            17,
+            26,
+            30,
+            48
+          ],
+          "matching_numbers": [],
+          "match_count": 0
+        },
+        {
+          "line": 6,
+          "numbers": [
+            3,
+            10,
+            13,
+            33,
+            34,
+            36
+          ],
+          "matching_numbers": [],
+          "match_count": 0
+        },
+        {
+          "line": 7,
+          "numbers": [
+            22,
+            23,
+            24,
+            42,
+            45,
+            47
+          ],
+          "matching_numbers": [
+            42
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 8,
+          "numbers": [
+            4,
+            7,
+            12,
+            39,
+            43,
+            46
+          ],
+          "matching_numbers": [],
+          "match_count": 0
+        },
+        {
+          "line": 9,
+          "numbers": [
+            9,
+            14,
+            28,
+            31,
+            41,
+            42
+          ],
+          "matching_numbers": [
+            14,
+            42
+          ],
+          "match_count": 2
+        },
+        {
+          "line": 10,
+          "numbers": [
+            6,
+            12,
+            15,
+            27,
+            38,
+            40
+          ],
+          "matching_numbers": [],
+          "match_count": 0
+        },
+        {
+          "line": 11,
+          "numbers": [
+            1,
+            20,
+            24,
+            35,
+            40,
+            41
+          ],
+          "matching_numbers": [
+            20,
+            35
+          ],
+          "match_count": 2
+        },
+        {
+          "line": 12,
+          "numbers": [
+            3,
+            6,
+            16,
+            29,
+            31,
+            43
+          ],
+          "matching_numbers": [
+            16
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 13,
+          "numbers": [
+            14,
+            19,
+            21,
+            46,
+            47,
+            49
+          ],
+          "matching_numbers": [
+            14,
+            21
+          ],
+          "match_count": 2
+        },
+        {
+          "line": 14,
+          "numbers": [
+            6,
+            20,
+            23,
+            25,
+            33,
+            44
+          ],
+          "matching_numbers": [
+            20
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 15,
+          "numbers": [
+            2,
+            3,
+            18,
+            22,
+            39,
+            41
+          ],
+          "matching_numbers": [],
+          "match_count": 0
+        },
+        {
+          "line": 16,
+          "numbers": [
+            5,
+            17,
+            29,
+            30,
+            32,
+            40
+          ],
+          "matching_numbers": [],
+          "match_count": 0
+        },
+        {
+          "line": 17,
+          "numbers": [
+            2,
+            11,
+            21,
+            31,
+            32,
+            34
+          ],
+          "matching_numbers": [
+            21
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 18,
+          "numbers": [
+            4,
+            13,
+            18,
+            25,
+            32,
+            35
+          ],
+          "matching_numbers": [
+            35
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 19,
+          "numbers": [
+            1,
+            4,
+            7,
+            36,
+            37,
+            42
+          ],
+          "matching_numbers": [
+            42
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 20,
+          "numbers": [
+            5,
+            10,
+            14,
+            25,
+            26,
+            27
+          ],
+          "matching_numbers": [
+            14
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 21,
+          "numbers": [
+            1,
+            8,
+            16,
+            44,
+            45,
+            49
+          ],
+          "matching_numbers": [
+            16
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 22,
+          "numbers": [
+            5,
+            15,
+            19,
+            34,
+            44,
+            48
+          ],
+          "matching_numbers": [],
+          "match_count": 0
+        }
+      ]
+    }
+  ],
+  "main_k22_pool": {
+    "size": 22,
+    "matches": [
+      20,
+      16,
+      35,
+      42,
+      21
+    ],
+    "match_count": 5,
+    "main18_matches": [
+      20,
+      16,
+      35
+    ],
+    "main18_hits": 3
+  },
+  "extended_count_by_matches": {
+    "0": 7,
+    "1": 12,
+    "2": 3
+  },
+  "interpretation": "22-line proposal covered all winning numbers across the 22 rows but no individual row had at least three, so none won. Wide number coverage is not a guarantee of matching 3 in one row. No proven K22 forecasting skill. Both proposals are alternatives; do not aggregate stakes without confirming which was actually played.",
+  "ticket_purchase_status": "UNCONFIRMED",
+  "hypothetical_four_draw_90_93": {
+    "draw90_stake": 6.3,
+    "draw90_payout": 6.5,
+    "draw91_stake": 6.3,
+    "draw91_payout": 14.2,
+    "draw92_stake": 7.2,
+    "draw92_payout": 5.2,
+    "draw93_22line_stake": 19.8,
+    "draw93_22line_payout": 0,
+    "total_stake": 39.6,
+    "total_payout": 25.9,
+    "total_net": -13.7,
+    "all_purchase_not_confirmed": true
+  }
+}
