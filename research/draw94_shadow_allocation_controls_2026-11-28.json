@@ -1,0 +1,298 @@
+{
+  "schema": "lottery_lab_draw94_shadow_only_allocation_controls_v1",
+  "game": "6/49",
+  "target_draw": 94,
+  "draw_date": "2026-11-29",
+  "created": "2026-11-28",
+  "freeze_status": "FROZEN_RESEARCH_ONLY_NOT_PURCHASED",
+  "note": "Neither control changes the user's originally frozen 8/22 rows. No control numbers were chosen using draw94 results; cutoff official draw93.",
+  "source": {
+    "8": "data/proposed_tickets_2026-11-29_draw94_8x649_v1.json",
+    "22": "data/proposed_tickets_2026-11-29_draw94_22x649_v2_budget20.json"
+  },
+  "controls": {
+    "disjoint_8": {
+      "lines": [
+        [
+          2,
+          4,
+          14,
+          17,
+          33,
+          41
+        ],
+        [
+          5,
+          16,
+          20,
+          26,
+          38,
+          49
+        ],
+        [
+          1,
+          12,
+          28,
+          29,
+          34,
+          40
+        ],
+        [
+          6,
+          9,
+          13,
+          22,
+          23,
+          47
+        ],
+        [
+          7,
+          15,
+          19,
+          31,
+          32,
+          43
+        ],
+        [
+          11,
+          18,
+          21,
+          27,
+          45,
+          48
+        ],
+        [
+          3,
+          8,
+          30,
+          35,
+          39,
+          44
+        ],
+        [
+          10,
+          25,
+          36,
+          37,
+          42,
+          46
+        ]
+      ],
+      "number_coverage": 48,
+      "stake_eur": 7.2
+    },
+    "balanced_22": {
+      "lines": [
+        [
+          5,
+          7,
+          20,
+          33,
+          36,
+          41
+        ],
+        [
+          2,
+          17,
+          20,
+          23,
+          43,
+          49
+        ],
+        [
+          5,
+          6,
+          11,
+          16,
+          26,
+          48
+        ],
+        [
+          2,
+          3,
+          14,
+          35,
+          36,
+          43
+        ],
+        [
+          21,
+          25,
+          28,
+          30,
+          45,
+          47
+        ],
+        [
+          6,
+          8,
+          10,
+          15,
+          39,
+          41
+        ],
+        [
+          9,
+          10,
+          17,
+          22,
+          34,
+          35
+        ],
+        [
+          1,
+          18,
+          24,
+          28,
+          31,
+          37
+        ],
+        [
+          29,
+          30,
+          32,
+          36,
+          44,
+          49
+        ],
+        [
+          8,
+          20,
+          21,
+          22,
+          31,
+          37
+        ],
+        [
+          8,
+          13,
+          19,
+          23,
+          40,
+          42
+        ],
+        [
+          2,
+          18,
+          26,
+          40,
+          41,
+          46
+        ],
+        [
+          7,
+          9,
+          39,
+          44,
+          45,
+          48
+        ],
+        [
+          10,
+          12,
+          16,
+          24,
+          30,
+          46
+        ],
+        [
+          17,
+          25,
+          26,
+          32,
+          33,
+          37
+        ],
+        [
+          3,
+          9,
+          13,
+          24,
+          25,
+          38
+        ],
+        [
+          1,
+          4,
+          12,
+          38,
+          47,
+          49
+        ],
+        [
+          5,
+          14,
+          27,
+          31,
+          40,
+          44
+        ],
+        [
+          3,
+          11,
+          12,
+          28,
+          32,
+          42
+        ],
+        [
+          4,
+          6,
+          21,
+          23,
+          29,
+          38
+        ],
+        [
+          4,
+          7,
+          15,
+          16,
+          19,
+          35
+        ],
+        [
+          18,
+          27,
+          34,
+          39,
+          42,
+          47
+        ]
+      ],
+      "number_coverage": 49,
+      "appear_twice": 15,
+      "appear_three_times": 34,
+      "no_3_or_more_overlap": true,
+      "stake_eur": 19.8
+    }
+  },
+  "theoretical_analysis": {
+    "simulation_runs": 200000,
+    "draw_distribution": "uniform without replacement, six out of 49",
+    "prng": "32-bit LCG seed 20261128 with shuffle then conditional draws; single common random sample for 8/22 models",
+    "results": {
+      "frozen8": {
+        "p_any3": 0.13886,
+        "p_any4": 0.00765,
+        "p_2plus3": 0.00904
+      },
+      "disjoint8": {
+        "p_any3": 0.14856,
+        "p_any4": 0.00799,
+        "p_2plus3": 0.00082
+      },
+      "frozen22": {
+        "p_any3": 0.36702,
+        "p_any4": 0.02151,
+        "p_2plus3": 0.04217
+      },
+      "balanced22": {
+        "p_any3": 0.37215,
+        "p_any4": 0.0218,
+        "p_2plus3": 0.03857
+      }
+    }
+  },
+  "no_predictive_claim": true
+}
