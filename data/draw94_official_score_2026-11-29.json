@@ -1,0 +1,576 @@
+{
+  "schema": "lottery_lab_draw94_official_economy_selection_score_v1",
+  "draw_no": 94,
+  "date": "2026-11-29",
+  "status": "OFFICIAL_RESULTS_VERIFIED_PURCHASE_UNCONFIRMED",
+  "results": {
+    "six_over_49": {
+      "winning_numbers": [
+        3,
+        9,
+        20,
+        27,
+        28,
+        34
+      ],
+      "source_url": "https://info.toto.bg/results/6x49/2026-94",
+      "payout_3_eur": 4.4
+    },
+    "six_over_42": {
+      "winning_numbers": [
+        18,
+        20,
+        27,
+        34,
+        37,
+        38
+      ],
+      "source_url": "https://info.toto.bg/results/6x42/2026-94",
+      "payout_3_eur": 4.3
+    }
+  },
+  "selected_economy": {
+    "six_over_49": {
+      "source": "data/proposed_tickets_2026-11-29_draw94_8x649_v1.json",
+      "lines": [
+        {
+          "line": 1,
+          "numbers": [
+            11,
+            15,
+            20,
+            30,
+            35,
+            38
+          ],
+          "matching_numbers": [
+            20
+          ],
+          "hits": 1
+        },
+        {
+          "line": 2,
+          "numbers": [
+            2,
+            9,
+            16,
+            29,
+            33,
+            37
+          ],
+          "matching_numbers": [
+            9
+          ],
+          "hits": 1
+        },
+        {
+          "line": 3,
+          "numbers": [
+            10,
+            19,
+            21,
+            27,
+            36,
+            49
+          ],
+          "matching_numbers": [
+            27
+          ],
+          "hits": 1
+        },
+        {
+          "line": 4,
+          "numbers": [
+            13,
+            18,
+            20,
+            30,
+            35,
+            39
+          ],
+          "matching_numbers": [
+            20
+          ],
+          "hits": 1
+        },
+        {
+          "line": 5,
+          "numbers": [
+            3,
+            8,
+            16,
+            29,
+            33,
+            34
+          ],
+          "matching_numbers": [
+            3,
+            34
+          ],
+          "hits": 2
+        },
+        {
+          "line": 6,
+          "numbers": [
+            12,
+            17,
+            21,
+            27,
+            36,
+            48
+          ],
+          "matching_numbers": [
+            27
+          ],
+          "hits": 1
+        },
+        {
+          "line": 7,
+          "numbers": [
+            22,
+            23,
+            24,
+            41,
+            44,
+            47
+          ],
+          "matching_numbers": [],
+          "hits": 0
+        },
+        {
+          "line": 8,
+          "numbers": [
+            1,
+            7,
+            14,
+            32,
+            43,
+            46
+          ],
+          "matching_numbers": [],
+          "hits": 0
+        }
+      ],
+      "summary": {
+        "line_count": 8,
+        "payout_eligible_lines": 0,
+        "highest_hits": 2,
+        "hit_histogram": {
+          "0": 2,
+          "1": 5,
+          "2": 1
+        },
+        "pool_hits": [
+          3,
+          9,
+          20,
+          27,
+          34
+        ]
+      },
+      "stake_eur": 7.2,
+      "payout_eur": 0
+    },
+    "six_over_42": {
+      "source": "user-visible pre-draw proposed lines in 2026-11-29 conversation",
+      "lines": [
+        {
+          "line": 1,
+          "numbers": [
+            4,
+            11,
+            17,
+            26,
+            33,
+            40
+          ],
+          "matching_numbers": [],
+          "hits": 0
+        },
+        {
+          "line": 2,
+          "numbers": [
+            8,
+            13,
+            19,
+            24,
+            31,
+            42
+          ],
+          "matching_numbers": [],
+          "hits": 0
+        }
+      ],
+      "summary": {
+        "line_count": 2,
+        "payout_eligible_lines": 0,
+        "highest_hits": 0,
+        "hit_histogram": {
+          "0": 2
+        },
+        "pool_hits": []
+      },
+      "stake_eur": 1.6,
+      "payout_eur": 0
+    },
+    "stake_eur_if_both_games_played": 8.8,
+    "payout_eur": 0,
+    "net_eur_if_both_games_played": -8.8
+  },
+  "unselected_research_comparison": {
+    "extended22": {
+      "source": "data/proposed_tickets_2026-11-29_draw94_22x649_v2_budget20.json",
+      "lines": [
+        {
+          "line": 1,
+          "numbers": [
+            11,
+            15,
+            20,
+            30,
+            35,
+            38
+          ],
+          "matching_numbers": [
+            20
+          ],
+          "hits": 1
+        },
+        {
+          "line": 2,
+          "numbers": [
+            2,
+            9,
+            16,
+            29,
+            33,
+            37
+          ],
+          "matching_numbers": [
+            9
+          ],
+          "hits": 1
+        },
+        {
+          "line": 3,
+          "numbers": [
+            10,
+            19,
+            21,
+            27,
+            36,
+            49
+          ],
+          "matching_numbers": [
+            27
+          ],
+          "hits": 1
+        },
+        {
+          "line": 4,
+          "numbers": [
+            13,
+            18,
+            20,
+            30,
+            35,
+            39
+          ],
+          "matching_numbers": [
+            20
+          ],
+          "hits": 1
+        },
+        {
+          "line": 5,
+          "numbers": [
+            3,
+            8,
+            16,
+            29,
+            33,
+            34
+          ],
+          "matching_numbers": [
+            3,
+            34
+          ],
+          "hits": 2
+        },
+        {
+          "line": 6,
+          "numbers": [
+            12,
+            17,
+            21,
+            27,
+            36,
+            48
+          ],
+          "matching_numbers": [
+            27
+          ],
+          "hits": 1
+        },
+        {
+          "line": 7,
+          "numbers": [
+            22,
+            23,
+            24,
+            41,
+            44,
+            47
+          ],
+          "matching_numbers": [],
+          "hits": 0
+        },
+        {
+          "line": 8,
+          "numbers": [
+            1,
+            7,
+            14,
+            32,
+            43,
+            46
+          ],
+          "matching_numbers": [],
+          "hits": 0
+        },
+        {
+          "line": 9,
+          "numbers": [
+            6,
+            20,
+            23,
+            33,
+            42,
+            49
+          ],
+          "matching_numbers": [
+            20
+          ],
+          "hits": 1
+        },
+        {
+          "line": 10,
+          "numbers": [
+            2,
+            5,
+            8,
+            31,
+            41,
+            46
+          ],
+          "matching_numbers": [],
+          "hits": 0
+        },
+        {
+          "line": 11,
+          "numbers": [
+            5,
+            16,
+            38,
+            39,
+            40,
+            45
+          ],
+          "matching_numbers": [],
+          "hits": 0
+        },
+        {
+          "line": 12,
+          "numbers": [
+            3,
+            5,
+            14,
+            17,
+            26,
+            42
+          ],
+          "matching_numbers": [
+            3
+          ],
+          "hits": 1
+        },
+        {
+          "line": 13,
+          "numbers": [
+            1,
+            9,
+            12,
+            26,
+            31,
+            44
+          ],
+          "matching_numbers": [
+            9
+          ],
+          "hits": 1
+        },
+        {
+          "line": 14,
+          "numbers": [
+            3,
+            4,
+            10,
+            25,
+            31,
+            38
+          ],
+          "matching_numbers": [
+            3
+          ],
+          "hits": 1
+        },
+        {
+          "line": 15,
+          "numbers": [
+            2,
+            6,
+            9,
+            25,
+            36,
+            45
+          ],
+          "matching_numbers": [
+            9
+          ],
+          "hits": 1
+        },
+        {
+          "line": 16,
+          "numbers": [
+            1,
+            6,
+            19,
+            28,
+            29,
+            30
+          ],
+          "matching_numbers": [
+            28
+          ],
+          "hits": 1
+        },
+        {
+          "line": 17,
+          "numbers": [
+            8,
+            11,
+            22,
+            35,
+            43,
+            48
+          ],
+          "matching_numbers": [],
+          "hits": 0
+        },
+        {
+          "line": 18,
+          "numbers": [
+            4,
+            19,
+            23,
+            26,
+            37,
+            40
+          ],
+          "matching_numbers": [],
+          "hits": 0
+        },
+        {
+          "line": 19,
+          "numbers": [
+            10,
+            13,
+            15,
+            28,
+            34,
+            45
+          ],
+          "matching_numbers": [
+            28,
+            34
+          ],
+          "hits": 2
+        },
+        {
+          "line": 20,
+          "numbers": [
+            14,
+            18,
+            21,
+            25,
+            40,
+            47
+          ],
+          "matching_numbers": [],
+          "hits": 0
+        },
+        {
+          "line": 21,
+          "numbers": [
+            4,
+            11,
+            28,
+            32,
+            37,
+            49
+          ],
+          "matching_numbers": [
+            28
+          ],
+          "hits": 1
+        },
+        {
+          "line": 22,
+          "numbers": [
+            7,
+            15,
+            18,
+            24,
+            27,
+            42
+          ],
+          "matching_numbers": [
+            27
+          ],
+          "hits": 1
+        }
+      ],
+      "summary": {
+        "line_count": 22,
+        "payout_eligible_lines": 0,
+        "highest_hits": 2,
+        "hit_histogram": {
+          "0": 7,
+          "1": 13,
+          "2": 2
+        },
+        "pool_hits": [
+          3,
+          9,
+          20,
+          27,
+          28,
+          34
+        ]
+      },
+      "stake_eur": 19.8,
+      "payout_eur": 0,
+      "note": "NOT selected: comparison only. Do not treat 22 lines as purchased."
+    }
+  },
+  "k22_selection": {
+    "source": "data/proposed_tickets_2026-11-29_draw94_8x649_v1.json",
+    "winning_values_inside_k22": [
+      20,
+      27,
+      9
+    ],
+    "count": 3
+  },
+  "interpretation": "Economy version has zero 3+ line matches in either game. No winning ticket in the two games. Official result and prize tables verified 30 Nov. Do not attribute any personal spending or wins without confirmation of actual ticket purchase. Preserve pre-draw tickets immutably."
+}
