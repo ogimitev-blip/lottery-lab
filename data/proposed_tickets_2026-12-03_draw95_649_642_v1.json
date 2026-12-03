@@ -1,0 +1,160 @@
+{
+  "schema": "lottery_lab_2026_draw95_20261203_predraw_v1",
+  "status": "FROZEN_PREDRAW_ASSISTANT_PROPOSAL_NOT_CONFIRMED_PLAYED",
+  "draw_no": 95,
+  "draw_date": "2026-12-03",
+  "prepared_on": "2026-12-03 Europe/Sofia",
+  "sources": {
+    "official_649": "https://info.toto.bg/results/6x49/2026-94",
+    "official_642": "https://info.toto.bg/results/6x42/2026-94",
+    "data_649": "data/draws_649.csv",
+    "data_642": "data/draws_642.csv",
+    "algorithm": "lottery/models.py"
+  },
+  "cutoff_draw_no": 94,
+  "cutoff_date": "2026-11-29",
+  "latest_winning_numbers_649": [
+    3,
+    9,
+    20,
+    27,
+    28,
+    34
+  ],
+  "latest_winning_numbers_642": [
+    18,
+    20,
+    27,
+    34,
+    37,
+    38
+  ],
+  "game_649": {
+    "rows": [
+      [
+        9,
+        15,
+        20,
+        27,
+        36,
+        49
+      ],
+      [
+        10,
+        11,
+        21,
+        28,
+        35,
+        37
+      ],
+      [
+        16,
+        19,
+        23,
+        29,
+        30,
+        33
+      ],
+      [
+        9,
+        14,
+        20,
+        27,
+        38,
+        47
+      ],
+      [
+        11,
+        12,
+        21,
+        26,
+        35,
+        39
+      ],
+      [
+        16,
+        19,
+        24,
+        29,
+        31,
+        34
+      ]
+    ],
+    "roles": [
+      "Main A",
+      "Main B",
+      "Main C",
+      "Variant A",
+      "Variant B",
+      "Variant C"
+    ],
+    "construction": "Main rows partition top18 model ranked numbers into 3 non-overlapping rows, balancing low/high, even/odd; variants each preserve exactly 3 and replace 3 numbers with close unused neighbors. No adjustments after the draw.",
+    "coverage_unique_numbers": 27,
+    "pairs": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "eur_per_line": 0.9,
+    "stake_eur": 5.4
+  },
+  "game_642": {
+    "rows": [
+      [
+        1,
+        12,
+        20,
+        26,
+        35,
+        41
+      ],
+      [
+        2,
+        7,
+        17,
+        28,
+        38,
+        40
+      ],
+      [
+        4,
+        5,
+        18,
+        23,
+        30,
+        42
+      ],
+      [
+        3,
+        8,
+        16,
+        21,
+        25,
+        36
+      ],
+      [
+        15,
+        19,
+        22,
+        24,
+        27,
+        29
+      ]
+    ],
+    "construction": "5 non-overlapping lines covering 30 distinct numbers, selected from current model rank top30 with varied number shape, including adjacent 4-5. Exploratory descriptive motifs only.",
+    "coverage_unique_numbers": 30,
+    "eur_per_line": 0.8,
+    "stake_eur": 4
+  },
+  "total_stake_eur": 9.4,
+  "caveat": "Lottery is random. Historical scoring and shape motifs do not establish prediction. Proposed lines not confirmed purchased. No Systems 9. Predraw freeze; do not overwrite."
+}
