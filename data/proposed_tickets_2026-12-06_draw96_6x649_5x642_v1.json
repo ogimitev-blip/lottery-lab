@@ -1,0 +1,151 @@
+{
+  "schema": "lottery_lab_predraw_ticket_recommendation_v1",
+  "draw_no": 96,
+  "draw_date": "2026-12-06",
+  "status": "FROZEN_PREDRAW_PROPOSAL_NOT_CONFIRMED_PLAYED",
+  "result_cutoff": {
+    "draw_no": 95,
+    "draw_date": "2026-12-03",
+    "game_649": [
+      14,
+      15,
+      26,
+      38,
+      43,
+      45
+    ],
+    "game_642": [
+      8,
+      17,
+      20,
+      22,
+      24,
+      41
+    ],
+    "sources": [
+      "https://info.toto.bg/results/6x49/2026-95",
+      "https://info.toto.bg/results/6x42/2026-95"
+    ]
+  },
+  "game_649": {
+    "rows": [
+      [
+        3,
+        12,
+        19,
+        26,
+        34,
+        41
+      ],
+      [
+        7,
+        16,
+        23,
+        30,
+        37,
+        44
+      ],
+      [
+        5,
+        14,
+        21,
+        28,
+        36,
+        47
+      ],
+      [
+        4,
+        12,
+        20,
+        26,
+        35,
+        41
+      ],
+      [
+        9,
+        16,
+        22,
+        30,
+        39,
+        44
+      ],
+      [
+        6,
+        14,
+        21,
+        29,
+        36,
+        46
+      ]
+    ],
+    "roles": [
+      "Main A",
+      "Main B",
+      "Main C",
+      "Variant A",
+      "Variant B",
+      "Variant C"
+    ],
+    "structure": "Three disjoint primary rows; each variant retains 3 of 6, with 3 substitutions each no more than 3 numeric units.",
+    "pair_overlap_counts": [
+      3,
+      3,
+      3
+    ],
+    "distinct_numbers": 27,
+    "price_per_line_eur": 1,
+    "special_draw": true,
+    "stake_eur": 6
+  },
+  "game_642": {
+    "rows": [
+      [
+        2,
+        9,
+        17,
+        26,
+        33,
+        40
+      ],
+      [
+        5,
+        12,
+        20,
+        27,
+        34,
+        41
+      ],
+      [
+        1,
+        14,
+        18,
+        23,
+        31,
+        38
+      ],
+      [
+        6,
+        7,
+        16,
+        24,
+        29,
+        37
+      ],
+      [
+        3,
+        11,
+        21,
+        22,
+        35,
+        42
+      ]
+    ],
+    "structure": "Five non-overlapping rows with shape diversity.",
+    "distinct_numbers": 30,
+    "price_per_line_eur": 0.8,
+    "stake_eur": 4
+  },
+  "total_eur": 10,
+  "method_note": "Pattern-diversification based selection, not a freshly recomputed K22 scoring run; no demonstrated predictive advantage over random tickets.",
+  "purchase_confirmed": false
+}
