@@ -1,0 +1,193 @@
+{
+  "schema": "lottery_lab_predraw_draw97_diversified_motifs_v2",
+  "status": "FROZEN_PREDRAW_REVISION_NOT_CONFIRMED_PLAYED",
+  "game": [
+    "6/49",
+    "6/42"
+  ],
+  "draw_no": 97,
+  "draw_date": "2026-12-10",
+  "supersedes": "data/proposed_tickets_2026-12-10_draw97_shape_6x649_2x642.json",
+  "note": "User requested motif diversification rather than forcing all three patterns in every row. Earlier proposal kept immutable.",
+  "result_cutoff_draw": 96,
+  "six49": {
+    "rows": [
+      [
+        6,
+        17,
+        18,
+        19,
+        34,
+        47
+      ],
+      [
+        8,
+        13,
+        23,
+        33,
+        40,
+        46
+      ],
+      [
+        5,
+        12,
+        19,
+        26,
+        38,
+        45
+      ],
+      [
+        6,
+        16,
+        18,
+        20,
+        35,
+        47
+      ],
+      [
+        9,
+        12,
+        24,
+        33,
+        40,
+        46
+      ],
+      [
+        5,
+        11,
+        19,
+        27,
+        39,
+        45
+      ]
+    ],
+    "roles": [
+      "Main A — triple consecutive",
+      "Main B — three matching terminal digits",
+      "Main C — arithmetic progression difference 7",
+      "Variant A — even-number step 2 progression",
+      "Variant B — doubling pair 12 and 24",
+      "Variant C — mirrored pairs summing to 50"
+    ],
+    "motif_examples": [
+      "17,18,19 consecutive",
+      "13,23,33 same final digit",
+      "5,12,19,26 step 7",
+      "16,18,20 step 2",
+      "12,24 doubling",
+      "5+45=50 and 11+39=50"
+    ],
+    "unique_numbers": 25
+  },
+  "six42": {
+    "rows": [
+      [
+        3,
+        6,
+        12,
+        24,
+        33,
+        42
+      ],
+      [
+        7,
+        17,
+        18,
+        25,
+        26,
+        36
+      ]
+    ],
+    "motif_examples": [
+      "3,6,12,24 doubling chain",
+      "7+36=43;17+26=43;18+25=43; adjacent 17–18 and 25–26"
+    ],
+    "unique_numbers": 12
+  },
+  "checks": {
+    "six49_distinct": 25,
+    "six42_distinct": 12,
+    "retained_pairs": [
+      {
+        "pair": "A",
+        "retained": [
+          6,
+          18,
+          47
+        ],
+        "replacements": [
+          {
+            "from": 17,
+            "to": 16
+          },
+          {
+            "from": 19,
+            "to": 20
+          },
+          {
+            "from": 34,
+            "to": 35
+          }
+        ]
+      },
+      {
+        "pair": "B",
+        "retained": [
+          33,
+          40,
+          46
+        ],
+        "replacements": [
+          {
+            "from": 8,
+            "to": 9
+          },
+          {
+            "from": 13,
+            "to": 12
+          },
+          {
+            "from": 23,
+            "to": 24
+          }
+        ]
+      },
+      {
+        "pair": "C",
+        "retained": [
+          5,
+          19,
+          45
+        ],
+        "replacements": [
+          {
+            "from": 12,
+            "to": 11
+          },
+          {
+            "from": 26,
+            "to": 27
+          },
+          {
+            "from": 38,
+            "to": 39
+          }
+        ]
+      }
+    ]
+  },
+  "price_assumption_eur": {
+    "per_line_649": 0.9,
+    "per_line_642": 0.8,
+    "total": 7
+  },
+  "exclusions": [
+    "System 9 not used"
+  ],
+  "caveats": [
+    "This is a user-selected structural diversification experiment, not evidence that motifs improve fair-draw odds.",
+    "Not a K22 re-run.",
+    "No proof of ticket purchase.",
+    "Use only this revision for prospective comparison if user selects it; keep original archived for comparison."
+  ]
+}
