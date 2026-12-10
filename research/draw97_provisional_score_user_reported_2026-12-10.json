@@ -1,0 +1,317 @@
+{
+  "schema": "lottery_lab_draw97_provisional_user_results_v1",
+  "draw_no": 97,
+  "draw_date": "2026-12-10",
+  "status": "USER_REPORTED_NOT_OFFICIALLY_VERIFIED",
+  "winning_numbers_user_reported": {
+    "6/49": [
+      8,
+      11,
+      18,
+      36,
+      39,
+      43
+    ],
+    "6/42": [
+      15,
+      19,
+      20,
+      26,
+      27,
+      37
+    ]
+  },
+  "official_status_note": "As of user request official site still shows draw 96; do not ingest as official or assign payout.",
+  "played_status": "USER_HAS_NOT_CONFIRMED_PURCHASE",
+  "final_user_selected_proposal_path": "data/proposed_tickets_2026-12-10_draw97_diversified_motifs_v2.json",
+  "earlier_superseded_proposal_path": "data/proposed_tickets_2026-12-10_draw97_shape_6x649_2x642.json",
+  "final_diversified": {
+    "six49": {
+      "per_line": [
+        {
+          "line": 1,
+          "numbers": [
+            6,
+            17,
+            18,
+            19,
+            34,
+            47
+          ],
+          "matches": [
+            18
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 2,
+          "numbers": [
+            8,
+            13,
+            23,
+            33,
+            40,
+            46
+          ],
+          "matches": [
+            8
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 3,
+          "numbers": [
+            5,
+            12,
+            19,
+            26,
+            38,
+            45
+          ],
+          "matches": [],
+          "match_count": 0
+        },
+        {
+          "line": 4,
+          "numbers": [
+            6,
+            16,
+            18,
+            20,
+            35,
+            47
+          ],
+          "matches": [
+            18
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 5,
+          "numbers": [
+            9,
+            12,
+            24,
+            33,
+            40,
+            46
+          ],
+          "matches": [],
+          "match_count": 0
+        },
+        {
+          "line": 6,
+          "numbers": [
+            5,
+            11,
+            19,
+            27,
+            39,
+            45
+          ],
+          "matches": [
+            11,
+            39
+          ],
+          "match_count": 2
+        }
+      ],
+      "summary": {
+        "matching_unique_numbers": [
+          8,
+          11,
+          18,
+          39
+        ],
+        "maximum_matches": 2,
+        "winning_lines_3plus": 0
+      }
+    },
+    "six42": {
+      "per_line": [
+        {
+          "line": 1,
+          "numbers": [
+            3,
+            6,
+            12,
+            24,
+            33,
+            42
+          ],
+          "matches": [],
+          "match_count": 0
+        },
+        {
+          "line": 2,
+          "numbers": [
+            7,
+            17,
+            18,
+            25,
+            26,
+            36
+          ],
+          "matches": [
+            26
+          ],
+          "match_count": 1
+        }
+      ],
+      "summary": {
+        "matching_unique_numbers": [
+          26
+        ],
+        "maximum_matches": 1,
+        "winning_lines_3plus": 0
+      }
+    }
+  },
+  "earlier_uniform": {
+    "six49": {
+      "per_line": [
+        {
+          "line": 1,
+          "numbers": [
+            7,
+            14,
+            24,
+            25,
+            34,
+            44
+          ],
+          "matches": [],
+          "match_count": 0
+        },
+        {
+          "line": 2,
+          "numbers": [
+            9,
+            18,
+            19,
+            29,
+            39,
+            40
+          ],
+          "matches": [
+            18,
+            39
+          ],
+          "match_count": 2
+        },
+        {
+          "line": 3,
+          "numbers": [
+            4,
+            8,
+            16,
+            17,
+            32,
+            41
+          ],
+          "matches": [
+            8
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 4,
+          "numbers": [
+            6,
+            14,
+            23,
+            24,
+            34,
+            45
+          ],
+          "matches": [],
+          "match_count": 0
+        },
+        {
+          "line": 5,
+          "numbers": [
+            9,
+            19,
+            20,
+            29,
+            38,
+            42
+          ],
+          "matches": [],
+          "match_count": 0
+        },
+        {
+          "line": 6,
+          "numbers": [
+            5,
+            8,
+            15,
+            16,
+            32,
+            43
+          ],
+          "matches": [
+            8,
+            43
+          ],
+          "match_count": 2
+        }
+      ],
+      "summary": {
+        "matching_unique_numbers": [
+          8,
+          18,
+          39,
+          43
+        ],
+        "maximum_matches": 2,
+        "winning_lines_3plus": 0
+      }
+    },
+    "six42": {
+      "per_line": [
+        {
+          "line": 1,
+          "numbers": [
+            3,
+            6,
+            16,
+            17,
+            26,
+            36
+          ],
+          "matches": [
+            26
+          ],
+          "match_count": 1
+        },
+        {
+          "line": 2,
+          "numbers": [
+            5,
+            10,
+            20,
+            21,
+            30,
+            40
+          ],
+          "matches": [
+            20
+          ],
+          "match_count": 1
+        }
+      ],
+      "summary": {
+        "matching_unique_numbers": [
+          20,
+          26
+        ],
+        "maximum_matches": 1,
+        "winning_lines_3plus": 0
+      }
+    }
+  },
+  "stake_if_purchased_eur": 7,
+  "total_winning_lines_in_final": 0,
+  "interpretation": "No 3+ hits in either strategy. Original and diversified both cover four of the six 6/49 winning numbers, but 6/42 original covered two winning numbers against diversified one's one. This is hypothetical comparison, not independent predictive edge."
+}
