@@ -1,0 +1,309 @@
+{
+  "schema": "lottery_lab_predraw_draw97_shape_emphasis_v1",
+  "game": [
+    "6/49",
+    "6/42"
+  ],
+  "draw_no": 97,
+  "draw_date": "2026-12-10",
+  "status": "FROZEN_PREDRAW_PROPOSAL_NOT_CONFIRMED_PLAYED",
+  "result_cutoff": {
+    "draw_no": 96,
+    "draw_date": "2026-12-06",
+    "six49": [
+      8,
+      16,
+      21,
+      31,
+      32,
+      41
+    ],
+    "six42": [
+      7,
+      20,
+      24,
+      35,
+      36,
+      40
+    ],
+    "official_source": "https://info.toto.bg/results/6x49/2026-96"
+  },
+  "methodology": "Structure-first demonstration requested by user after draw96: deliberately include consecutive numbers, >=3 matching final digits, and at least one doubling pair in each proposed line; maintain 3 main + 3 close variants for 6/49 with exactly 3 unchanged values in each pair and 3 nearby substitutions (distance <=3). Do not label K22-scored; historic archive currently through draw94.",
+  "six49": {
+    "rows": [
+      [
+        7,
+        14,
+        24,
+        25,
+        34,
+        44
+      ],
+      [
+        9,
+        18,
+        19,
+        29,
+        39,
+        40
+      ],
+      [
+        4,
+        8,
+        16,
+        17,
+        32,
+        41
+      ],
+      [
+        6,
+        14,
+        23,
+        24,
+        34,
+        45
+      ],
+      [
+        9,
+        19,
+        20,
+        29,
+        38,
+        42
+      ],
+      [
+        5,
+        8,
+        15,
+        16,
+        32,
+        43
+      ]
+    ],
+    "roles": [
+      "Main A",
+      "Main B",
+      "Main C",
+      "Variant A",
+      "Variant B",
+      "Variant C"
+    ],
+    "motifs": [
+      {
+        "consecutive_pairs": [
+          [
+            24,
+            25
+          ]
+        ],
+        "terminal_digits": [
+          [
+            14,
+            24,
+            34,
+            44
+          ]
+        ],
+        "doubling_pairs": [
+          [
+            7,
+            14
+          ]
+        ]
+      },
+      {
+        "consecutive_pairs": [
+          [
+            18,
+            19
+          ],
+          [
+            39,
+            40
+          ]
+        ],
+        "terminal_digits": [
+          [
+            9,
+            19,
+            29,
+            39
+          ]
+        ],
+        "doubling_pairs": [
+          [
+            9,
+            18
+          ]
+        ]
+      },
+      {
+        "consecutive_pairs": [
+          [
+            16,
+            17
+          ]
+        ],
+        "terminal_digits": [],
+        "doubling_pairs": [
+          [
+            4,
+            8
+          ],
+          [
+            8,
+            16
+          ],
+          [
+            16,
+            32
+          ]
+        ]
+      },
+      {
+        "consecutive_pairs": [
+          [
+            23,
+            24
+          ]
+        ],
+        "terminal_digits": [
+          [
+            14,
+            24,
+            34
+          ]
+        ],
+        "doubling_pairs": []
+      },
+      {
+        "consecutive_pairs": [
+          [
+            19,
+            20
+          ]
+        ],
+        "terminal_digits": [
+          [
+            9,
+            19,
+            29
+          ]
+        ],
+        "doubling_pairs": [
+          [
+            19,
+            38
+          ]
+        ]
+      },
+      {
+        "consecutive_pairs": [
+          [
+            15,
+            16
+          ]
+        ],
+        "terminal_digits": [],
+        "doubling_pairs": [
+          [
+            8,
+            16
+          ],
+          [
+            16,
+            32
+          ]
+        ]
+      }
+    ],
+    "unique_numbers": 27,
+    "price_per_line_eur": 0.9,
+    "total_eur": 5.4
+  },
+  "six42": {
+    "rows": [
+      [
+        3,
+        6,
+        16,
+        17,
+        26,
+        36
+      ],
+      [
+        5,
+        10,
+        20,
+        21,
+        30,
+        40
+      ]
+    ],
+    "motifs": [
+      {
+        "consecutive_pairs": [
+          [
+            16,
+            17
+          ]
+        ],
+        "terminal_digits": [
+          [
+            6,
+            16,
+            26,
+            36
+          ]
+        ],
+        "doubling_pairs": [
+          [
+            3,
+            6
+          ]
+        ]
+      },
+      {
+        "consecutive_pairs": [
+          [
+            20,
+            21
+          ]
+        ],
+        "terminal_digits": [
+          [
+            10,
+            20,
+            30,
+            40
+          ]
+        ],
+        "doubling_pairs": [
+          [
+            5,
+            10
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            20,
+            40
+          ]
+        ]
+      }
+    ],
+    "unique_numbers": 12,
+    "price_per_line_eur": 0.8,
+    "total_eur": 1.6
+  },
+  "budget_eur": 7,
+  "guards": [
+    "No lottery combination has an advantage in the odds for a fair draw.",
+    "The exact structural motifs were chosen after draw96, so any future outcome must be judged prospectively.",
+    "Do not overwrite this pre-draw snapshot.",
+    "No proof user purchased the tickets.",
+    "No System 9."
+  ]
+}
