@@ -1,0 +1,437 @@
+{
+  "schema": "lottery_lab_2026_draw98_original_k22_paired_three_swap_with_diverse_motifs_v2_four642",
+  "draw_no": 98,
+  "draw_date": "2026-12-13",
+  "game": [
+    "6/49",
+    "6/42"
+  ],
+  "status": "FROZEN_PREDRAW_USER_REVISION_NOT_CONFIRMED_PLAYED",
+  "previous_draw": {
+    "draw_no": 97,
+    "draw_date": "2026-12-10",
+    "six49": [
+      8,
+      11,
+      18,
+      36,
+      39,
+      43
+    ],
+    "six42": [
+      15,
+      19,
+      20,
+      26,
+      27,
+      37
+    ],
+    "official_sources": [
+      "https://info.toto.bg/results/6x49/2026-97",
+      "https://info.toto.bg/results/6x42/2026-97"
+    ]
+  },
+  "restored_strategy": "Original Lottery Lab: K22 flexible pool ranking; choose 18 highest scoring pool numbers as three disjoint main tickets; create one variant per main ticket retaining exactly three and changing other three to +/-1..3 neighbors; keep numeric motifs selective rather than mandatory on every line.",
+  "score_method": "lottery/models.py production_score_649 + flex_pool() reimplemented equivalently in JS from updated repository ordered draws; 6/42 production_score_642 considered as historic ranking, two disjoint rows from its 28-number flexible pool.",
+  "model_receipt": {
+    "input_history_rows_649": 304,
+    "input_history_rows_642": 281,
+    "ranked_primary_18": [
+      20,
+      36,
+      27,
+      16,
+      15,
+      8,
+      37,
+      21,
+      35,
+      49,
+      11,
+      28,
+      18,
+      38,
+      23,
+      30,
+      29,
+      19
+    ],
+    "flex_pool_22": [
+      20,
+      36,
+      27,
+      16,
+      15,
+      8,
+      37,
+      21,
+      35,
+      49,
+      11,
+      28,
+      18,
+      38,
+      23,
+      30,
+      29,
+      19,
+      9,
+      26,
+      43,
+      41
+    ],
+    "repeat_overlay_additions": [
+      43,
+      41
+    ],
+    "pool_member_count": 22
+  },
+  "six49": {
+    "main_rows": [
+      [
+        11,
+        16,
+        20,
+        21,
+        35,
+        49
+      ],
+      [
+        8,
+        18,
+        23,
+        28,
+        30,
+        37
+      ],
+      [
+        15,
+        19,
+        27,
+        29,
+        36,
+        38
+      ]
+    ],
+    "variant_rows": [
+      [
+        12,
+        16,
+        20,
+        22,
+        33,
+        49
+      ],
+      [
+        8,
+        18,
+        24,
+        28,
+        31,
+        39
+      ],
+      [
+        14,
+        19,
+        27,
+        32,
+        34,
+        38
+      ]
+    ],
+    "rows": [
+      [
+        11,
+        16,
+        20,
+        21,
+        35,
+        49
+      ],
+      [
+        8,
+        18,
+        23,
+        28,
+        30,
+        37
+      ],
+      [
+        15,
+        19,
+        27,
+        29,
+        36,
+        38
+      ],
+      [
+        12,
+        16,
+        20,
+        22,
+        33,
+        49
+      ],
+      [
+        8,
+        18,
+        24,
+        28,
+        31,
+        39
+      ],
+      [
+        14,
+        19,
+        27,
+        32,
+        34,
+        38
+      ]
+    ],
+    "roles": [
+      "Main A",
+      "Main B",
+      "Main C",
+      "Variant A",
+      "Variant B",
+      "Variant C"
+    ],
+    "motifs": [
+      {
+        "rows": [
+          1,
+          4
+        ],
+        "description": "Consecutive 20–21 in A; stepped pair 20–22 in A′."
+      },
+      {
+        "rows": [
+          2,
+          5
+        ],
+        "description": "Same last digit 8/18/28 in B and B′."
+      },
+      {
+        "rows": [
+          3,
+          6
+        ],
+        "description": "Doubling pair 19/38 in C and C′; 29/36/38 add varied spacing."
+      }
+    ],
+    "pair_audit": [
+      {
+        "pair": "A",
+        "retained": [
+          16,
+          20,
+          49
+        ],
+        "substitutions": [
+          {
+            "from": 11,
+            "to": 12,
+            "delta": 1
+          },
+          {
+            "from": 21,
+            "to": 22,
+            "delta": 1
+          },
+          {
+            "from": 35,
+            "to": 33,
+            "delta": -2
+          }
+        ]
+      },
+      {
+        "pair": "B",
+        "retained": [
+          8,
+          18,
+          28
+        ],
+        "substitutions": [
+          {
+            "from": 23,
+            "to": 24,
+            "delta": 1
+          },
+          {
+            "from": 30,
+            "to": 31,
+            "delta": 1
+          },
+          {
+            "from": 37,
+            "to": 39,
+            "delta": 2
+          }
+        ]
+      },
+      {
+        "pair": "C",
+        "retained": [
+          19,
+          27,
+          38
+        ],
+        "substitutions": [
+          {
+            "from": 15,
+            "to": 14,
+            "delta": -1
+          },
+          {
+            "from": 29,
+            "to": 32,
+            "delta": 3
+          },
+          {
+            "from": 36,
+            "to": 34,
+            "delta": -2
+          }
+        ]
+      }
+    ],
+    "distinct_numbers": 27,
+    "line_count": 6,
+    "price_per_line_eur": 0.9,
+    "total_eur": 5.4
+  },
+  "six42": {
+    "rows": [
+      [
+        7,
+        17,
+        20,
+        24,
+        35,
+        38
+      ],
+      [
+        12,
+        15,
+        18,
+        23,
+        40,
+        41
+      ],
+      [
+        8,
+        16,
+        19,
+        26,
+        36,
+        37
+      ],
+      [
+        1,
+        4,
+        21,
+        22,
+        27,
+        28
+      ]
+    ],
+    "distinct_numbers": 24,
+    "line_count": 4,
+    "price_per_line_eur": 0.8,
+    "total_eur": 3.2,
+    "motifs": [
+      "Row 1: repeated ending 7 and 17.",
+      "Row 2: 40-41 consecutive.",
+      "Row 3: 8-16 doubling, 16-26-36 arithmetic progression step 10, 36-37 consecutive.",
+      "Row 4: two consecutive pairs 21-22 and 27-28."
+    ]
+  },
+  "budget_eur": 8.6,
+  "research_controls": {
+    "six_disjoint_equal_stake_shadow_only": {
+      "rows": [
+        [
+          11,
+          16,
+          20,
+          21,
+          35,
+          49
+        ],
+        [
+          8,
+          18,
+          23,
+          28,
+          30,
+          37
+        ],
+        [
+          15,
+          19,
+          27,
+          29,
+          36,
+          38
+        ],
+        [
+          9,
+          10,
+          26,
+          33,
+          34,
+          43
+        ],
+        [
+          2,
+          3,
+          13,
+          14,
+          17,
+          45
+        ],
+        [
+          4,
+          7,
+          24,
+          31,
+          32,
+          41
+        ]
+      ],
+      "distinct_numbers": 36,
+      "note": "Never presented as a purchase option. Shadow comparator, matching six tickets' price, same original main three; non-overlapping other three."
+    }
+  },
+  "no_system_9": true,
+  "caveats": [
+    "A numeric motif, K22 score, and closeness cannot change the probability of a given 6-number ticket in a fair lottery.",
+    "Six disjoint control tickets have greater chance of at least one prize-qualifying triple than overlapping paired tickets under uniform randomness; original paired design is retained for research comparability, not because of proven edge.",
+    "User purchase not confirmed. Lock pre-draw revision; use a different file for further changes.",
+    "Historic dataset includes older undated rows; model score is exploratory, not independently validated.",
+    "Draw 98 is regular per lottery/wheels.py SPECIAL_649_2026; verify retailer receipt price."
+  ],
+  "supersedes": "data/proposed_tickets_2026-12-13_draw98_original_k22_with_motifs_v1.json",
+  "revision": "Two new nonoverlapping 6/42 lines added to the existing two. All 6/49 rows untouched. 6/42 rows constructed with unused numbers from prior K28 pool after rank review, with limited distinct motifs. 4 lines use 24 distinct numbers in total.",
+  "new_lines_642": [
+    [
+      8,
+      16,
+      19,
+      26,
+      36,
+      37
+    ],
+    [
+      1,
+      4,
+      21,
+      22,
+      27,
+      28
+    ]
+  ],
+  "original_six49_and_six42_first_two_preserved": true
+}
